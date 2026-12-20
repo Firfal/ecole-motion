@@ -54,6 +54,11 @@
         "source": "/cgv",
         "destination": "https://app.ecolemotion.com/legal/cgv",
         "type": 301
+      },
+      {
+        "source": "/lancement",
+        "destination": "/",
+        "type": 302
       }
     ]
   },
