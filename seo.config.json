@@ -65,7 +65,8 @@
       "sitemap": false
     },
     "/cgv": {
-      "title": "Conditions générales de vente | Ecole Motion"
+      "title": "Conditions générales de vente | Ecole Motion",
+      "sitemap": false
     },
     "/ressources/fichiers-sources": {
       "title": "Fichiers sources After Effects gratuits | Ecole Motion",
